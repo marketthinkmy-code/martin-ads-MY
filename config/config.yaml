@@ -89,7 +89,7 @@ kpi:
   cpl_cut_pct: 30                        # rule 1: cut this % of the daily budget
   cpl_cut_floor_myr: 50.00               # rule 1: never cut below this (the account's ad-set minimum)
   cpl_cut_respect_cpa: true              # an ad with 60d MY sales at CPA <= healthy_max is never cut
-  cpl_zero_reg_spend_multiple: 1.5       # rule 2: 1.5 x target CPL = RM90 spent with 0 registrations -> pause
+  cpl_zero_reg_spend_multiple: 1.33333   # rule 2: 1.33333 x target CPL RM60 = RM80 spent (week-to-date from Thursday) with 0 registrations -> pause (operator 2026-12-28; was 1.5 = RM90)
   cpl_min_spend_myr: 100.00              # a CPL is only judged once the ad has spent >= this (MYR)
   cpl_lookback: "week_thu"               # week-to-date from Thursday (the weekly ON/reset)
   pause_zero_lead_after_spend: true      # rule 2 on/off
