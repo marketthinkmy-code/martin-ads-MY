@@ -1,0 +1,53 @@
+{
+  "renames": [
+    {
+      "id": "120250557945790575",
+      "name": "Parents 3-17 + Engaged"
+    },
+    {
+      "id": "120250557978340575",
+      "name": "Parents 3-17 + Engaged"
+    },
+    {
+      "id": "120250557985980575",
+      "name": "Parents 3-17 + Engaged"
+    },
+    {
+      "id": "120250557987820575",
+      "name": "Parents 3-17 + Engaged"
+    },
+    {
+      "id": "120250557988730575",
+      "name": "Interest: Family and Relationships"
+    },
+    {
+      "id": "120250557989790575",
+      "name": "Interest: Family and Relationships"
+    },
+    {
+      "id": "120250557991130575",
+      "name": "Interest: Family and Relationships"
+    },
+    {
+      "id": "120250557992150575",
+      "name": "Interest: Family and Relationships"
+    },
+    {
+      "id": "120250557993480575",
+      "name": "Broad MY 25+"
+    },
+    {
+      "id": "120250557994750575",
+      "name": "Broad MY 25+"
+    },
+    {
+      "id": "120250557995670575",
+      "name": "Broad MY 25+"
+    },
+    {
+      "id": "120250557997220575",
+      "name": "Broad MY 25+"
+    }
+  ],
+  "_note": "2026-12-28 operator: ad set names = audience name only, no extra suffixes; keep names simple."
+}
