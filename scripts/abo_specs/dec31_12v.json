@@ -1,0 +1,142 @@
+{
+  "mode": "check",
+  "budget_myr": 80,
+  "start_time": "2026-12-31T00:00:00+0800",
+  "regulation_id": "906280303921826",
+  "extra_excluded": [
+    "120248429743500575"
+  ],
+  "videos": [
+    {
+      "key": "dh1",
+      "drive_file_id": "1e1UA314cEicwZ53xoRcofxRYUf6iJ7zU",
+      "video_name": "马丁新马 Dec Hook 1#",
+      "ad_name": "马丁新马 Dec Hook 1",
+      "headline": "",
+      "body": ""
+    },
+    {
+      "key": "dh2",
+      "drive_file_id": "11C_nLlu7vStTQOA7vYlZx-rSNqTEt_10",
+      "video_name": "马丁新马 Dec Hook 2#",
+      "ad_name": "马丁新马 Dec Hook 2",
+      "headline": "",
+      "body": ""
+    },
+    {
+      "key": "h3",
+      "drive_file_id": "15L4SqjZ4bcxGX0Irsn_HyJ5BnBy20yA5",
+      "video_name": "SGMYH3#",
+      "ad_name": "SGMYH3",
+      "headline": "",
+      "body": ""
+    },
+    {
+      "key": "h4",
+      "drive_file_id": "1sy4k78v8i7Rkg3shBMZOsG55xHAqHr92",
+      "video_name": "SGMYH4#",
+      "ad_name": "SGMYH4",
+      "headline": "",
+      "body": ""
+    },
+    {
+      "key": "h5",
+      "drive_file_id": "1URWq52UsGWYNjKqxHyDtTzd1hR8QfqkO",
+      "video_name": "SGMYH5#",
+      "ad_name": "SGMYH5",
+      "headline": "",
+      "body": ""
+    },
+    {
+      "key": "h6",
+      "drive_file_id": "1rmGIEcAn-6akU2ghTVvhJ1a_ysrHo_8M",
+      "video_name": "SGMYH6#",
+      "ad_name": "SGMYH6",
+      "headline": "",
+      "body": ""
+    },
+    {
+      "key": "h7",
+      "drive_file_id": "1V4dDrYBR-VzSX-O8cKy1_9NWn3qVygmO",
+      "video_name": "馬丁 SGMYH7#",
+      "ad_name": "馬丁 SGMYH7",
+      "headline": "",
+      "body": ""
+    },
+    {
+      "key": "h8",
+      "drive_file_id": "1S6TnUVsHQhD2qLrePBpfealDe_TcVtIY",
+      "video_name": "馬丁 SGMYH8#",
+      "ad_name": "馬丁 SGMYH8",
+      "headline": "",
+      "body": ""
+    },
+    {
+      "key": "h9",
+      "drive_file_id": "18uIaCw5iuJbjOhFc8aAc5Ztidw8DsmXW",
+      "video_name": "马丁 SGMYH9#",
+      "ad_name": "马丁 SGMYH9",
+      "headline": "",
+      "body": ""
+    },
+    {
+      "key": "h10",
+      "drive_file_id": "1qkea7spZlhp31lkcPZBbIkUTu3PdrxuM",
+      "video_name": "马丁 SGMYH10#",
+      "ad_name": "马丁 SGMYH10",
+      "headline": "",
+      "body": ""
+    },
+    {
+      "key": "h11",
+      "drive_file_id": "1C1Pgq7aQ75PIrhRtGvXx2e1pG_3M-njs",
+      "video_name": "马丁 SGMYH11#",
+      "ad_name": "马丁 SGMYH11",
+      "headline": "",
+      "body": ""
+    },
+    {
+      "key": "h12",
+      "drive_file_id": "1auDRor_zyycvu_-GCINfVpQnXIGH076_",
+      "video_name": "马丁 SGMYH12#",
+      "ad_name": "马丁 SGMYH12",
+      "headline": "",
+      "body": ""
+    }
+  ],
+  "campaigns": [
+    {
+      "name": "[MY] 儿童长高方程式 | Parents 3-17 + Engaged | DEC 新片 ABO | 1-4-4 | DEC 31",
+      "adset_prefix": "Parents 3-17 + Engaged · ",
+      "source_adset_id": "120249462359340575",
+      "videos": [
+        "dh1",
+        "dh2",
+        "h3",
+        "h4"
+      ]
+    },
+    {
+      "name": "[MY] 儿童长高方程式 | Family and Relationships | DEC 新片 ABO | 1-4-4 | DEC 31",
+      "adset_prefix": "Family and Relationships · ",
+      "source_adset_id": "120250000275460575",
+      "videos": [
+        "h5",
+        "h6",
+        "h7",
+        "h8"
+      ]
+    },
+    {
+      "name": "[MY] 儿童长高方程式 | Broad MY 25+ | DEC 新片 ABO | 1-4-4 | DEC 31",
+      "adset_prefix": "Broad MY 25+ · ",
+      "source_adset_id": "120246581926390575",
+      "videos": [
+        "h9",
+        "h10",
+        "h11",
+        "h12"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+name: adbot · build ABO creative test (spec-triggered)
+
+# Build an ABO creative test from a spec under scripts/abo_specs/: one ad set per video, each with
+# its own budget and a scheduled start time, cloning a source ad set's audience and placements.
+# The spec's "mode" decides what runs: "check" is read-only (Drive access, source ad sets, copy
+# present); "build" uploads the videos and creates everything PAUSED. SU-token path — the only
+# channel that can upload video files. The Drive folder must be shared with the service account.
+#
+# Only a push touching scripts/abo_specs/** fires it, so the script and this file can be pushed
+# on their own without a run.
+
+on:
+  workflow_dispatch:
+    inputs:
+      spec_path:
+        description: "path to the ABO spec JSON"
+        type: string
+        required: true
+  push:
+    branches: ["claude/sweet-curie-b6vql4"]
+    paths:
+      - "scripts/abo_specs/**"
+
+concurrency:
+  group: adbot-abo-test
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install .
+      - name: Build ABO creative test
+        env:
+          ADBOT_ROOT: ${{ github.workspace }}
+          ADBOT_CONFIG: ${{ github.workspace }}/config/config.yaml
+          ADBOT_AD_SPEC: ${{ inputs.spec_path || 'scripts/abo_specs/dec31_12v.json' }}
+          META_SYSTEM_USER_TOKEN: ${{ secrets.META_SYSTEM_USER_TOKEN }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          GOOGLE_SERVICE_ACCOUNT_JSON_B64: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON_B64 }}
+        run: python scripts/build_abo_test.py
