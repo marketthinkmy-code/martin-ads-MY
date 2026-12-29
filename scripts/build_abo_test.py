@@ -13,7 +13,7 @@ Spec JSON (path via ADBOT_AD_SPEC):
   regulation_id   verified advertiser/payer id for regional_regulation_identities (optional)
   extra_excluded  custom-audience ids to exclude on every ad set, on top of the source's
   videos[]        {key, drive_file_id, video_name, ad_name, headline, body|body_file}
-  campaigns[]     {name, source_adset_id, adset_prefix, videos:[key,...]}
+  campaigns[]     {name, source_adset_id, adset_prefix | adset_name (fixed name for every ad set), videos:[key,...]}
 """
 from __future__ import annotations
 
@@ -147,7 +147,7 @@ def main() -> None:
         for vkey in camp["videos"]:
             item = lib[vkey]
             fields = dict(
-                campaign_id=cid, name=f"{camp.get('adset_prefix', '')}{item['caption']['name']}",
+                campaign_id=cid, name=camp.get('adset_name') or f"{camp.get('adset_prefix', '')}{item['caption']['name']}",
                 optimization_goal=m.optimization_goal, billing_event="IMPRESSIONS",
                 bid_strategy="LOWEST_COST_WITHOUT_CAP", daily_budget=budget_cents,
                 promoted_object=m.promoted_object, targeting=targeting,

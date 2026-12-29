@@ -1,5 +1,5 @@
 {
-  "mode": "build",
+  "mode": "done",
   "budget_myr": 80,
   "start_time": "2026-12-31T00:00:00+0800",
   "regulation_id": "906280303921826",
@@ -139,5 +139,5 @@
       ]
     }
   ],
-  "_note": "2026-12-28 operator: body = per-script opening + winning Sinus copy verbatim (operator-supplied text incl. 双执照 line and hashtags); headlines 🔴 per script; names = script titles; 3 ABO campaigns x 4, RM80 per ad set, start 2026-12-31 00:00 MYT."
+  "_note": "2026-12-28 operator: body = per-script opening + winning Sinus copy verbatim (operator-supplied text incl. 双执照 line and hashtags); headlines 🔴 per script; names = script titles; 3 ABO campaigns x 4, RM80 per ad set, start 2026-12-31 00:00 MYT. BUILT 2026-12-28 (campaigns 120250557944040575 / 120250557988470575 / 120250557993410575) — mode 'done' so later pushes only run the read-only check."
 }
