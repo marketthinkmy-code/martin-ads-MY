@@ -1,5 +1,5 @@
 {
-  "mode": "check",
+  "mode": "build",
   "budget_myr": 80,
   "start_time": "2026-12-31T00:00:00+0800",
   "regulation_id": "906280303921826",
@@ -23,7 +23,7 @@
   "videos": [
     {
       "key": "dh1b",
-      "drive_file_id": "TBD",
+      "drive_file_id": "19d0XUjGJgGl7MLZEEhFnH0ZHHwVm9M97",
       "video_name": "马丁新马_Dec_Hook_1_身高测试_v1.mp4",
       "ad_name": "Hook 1：孩子比同學矮，先別急著怪基因｜身高测试",
       "headline": "🔴 孩子比同学矮，先别急着怪基因",
@@ -31,7 +31,7 @@
     },
     {
       "key": "h3b",
-      "drive_file_id": "TBD",
+      "drive_file_id": "1KIrmhOFl71xCDB7IxYJRd1WCSGM0x-G8",
       "video_name": "SGMYH3_身高测试_v1.mp4",
       "ad_name": "Hook 3：孩子一到15歲，身高就定型了嗎？｜身高测试",
       "headline": "🔴 孩子一到 15 岁，身高就定型了吗？",
@@ -39,7 +39,7 @@
     },
     {
       "key": "h4b",
-      "drive_file_id": "TBD",
+      "drive_file_id": "1cR4O9BsmiXJ8uiatfWgrTkegVjgnCWCr",
       "video_name": "SGMYH4_身高测试_v1.mp4",
       "ad_name": "Hook 4：爸爸媽媽都不高，孩子就一定長不高嗎？｜身高测试",
       "headline": "🔴 爸爸妈妈都不高，孩子就一定长不高吗？",
@@ -47,7 +47,7 @@
     },
     {
       "key": "h7b",
-      "drive_file_id": "TBD",
+      "drive_file_id": "1RHr3da3_K8H5mNm1Q0kAuBcOCoXGKWbM",
       "video_name": "SGMYH7_身高测试_v1.mp4",
       "ad_name": "Hook 7：現在的孩子都很矮小？｜身高测试",
       "headline": "🔴 去年还差不多高，今年怎么差了半个头？",
@@ -55,7 +55,7 @@
     },
     {
       "key": "h10b",
-      "drive_file_id": "TBD",
+      "drive_file_id": "1zZTgjVZbA6WNixafd4Z7Dgt6Qi_ZjkdY",
       "video_name": "SGMYH10_身高测试_v1.mp4",
       "ad_name": "Hook 10：父母身高计算题｜身高测试",
       "headline": "🔴 爸爸 165、妈妈 155，孩子有机会长到 175 吗？",
