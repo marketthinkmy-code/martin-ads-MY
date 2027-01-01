@@ -120,7 +120,7 @@ kpi:
   #   孩子15岁以上          RM1,497 across two campaigns, 0 MY sales -> failed.
   # A hold is a promise to look again, not a permanent exemption — all three are handed back to the
   # monitor. Re-add a name here only with a fresh review date attached.
-  cpl_hold: []                           # ad-name substrings temporarily exempt from auto-pause (Sinus hold removed 2026-11-19, operator)
+  cpl_hold: ["Hook 9：我的孩子好矮哦"]   # operator 2027-01-01 「Hook 9 留着」: 1 backend registration the monitor cannot see (Meta shows 0); review with the other ads on 2027-01-03 evening
 
 cpa:                                     # cost per real PAID acquisition (joins the paid-list sheet)
   enabled: true
